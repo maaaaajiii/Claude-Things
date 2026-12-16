@@ -155,7 +155,7 @@ code{background:var(--neutral-bg);padding:.1rem .35rem;border-radius:4px;font-si
 <body>
 <div class="top"><div class="wrap">
 <h1>Dashboard Makro → Aset Beresiko</h1>
-<p class="sub">Ditarik 2026-12-16 07:04 WIB · 39 seri otomatis dari FRED &amp; CoinGecko,
+<p class="sub">Ditarik 2026-12-16 11:21 WIB · 39 seri otomatis dari FRED &amp; CoinGecko,
 sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendiri</p>
 </div></div>
 <nav><div class="navin">
@@ -174,23 +174,7 @@ sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendi
 <div class="pillrow"><span class="pill good">Kurva: Bull flattener</span><span class="pill warn">HY OAS 3,85%</span><span class="pill good">Sahm -0,03 / ambang 0,50</span><span class="pill neutral">Net liquidity $5,875 T</span></div>
 </div>
 <h2 id="s01"><span class="n">01</span>Yang berubah sejak refresh terakhir</h2>
-<p class="h2sub">Cuma seri di bawah ini yang punya cetakan resmi baru. Sisanya tidak berubah karena memang belum ada rilis baru.</p>
-<div class="scroll"><table><tr><th>Seri</th><th>Cetakan baru</th><th class="num">Nilai</th><th class="num">Perubahan</th></tr>
-<tr><td>DGS3MO</td><td>2026-12-14</td><td class="num">4,390</td><td class="num">+0,020</td></tr>
-<tr><td>DGS2</td><td>2026-12-14</td><td class="num">4,720</td><td class="num">-0,020</td></tr>
-<tr><td>DGS5</td><td>2026-12-14</td><td class="num">4,700</td><td class="num">-0,030</td></tr>
-<tr><td>DGS10</td><td>2026-12-14</td><td class="num">4,860</td><td class="num">-0,020</td></tr>
-<tr><td>DGS30</td><td>2026-12-14</td><td class="num">5,240</td><td class="num">-0,020</td></tr>
-<tr><td>DFII10</td><td>2026-12-14</td><td class="num">2,780</td><td class="num">-0,010</td></tr>
-<tr><td>DFII5</td><td>2026-12-14</td><td class="num">2,630</td><td class="num">-0,010</td></tr>
-<tr><td>T10YIE</td><td>2026-12-15</td><td class="num">2,070</td><td class="num">-0,010</td></tr>
-<tr><td>T5YIE</td><td>2026-12-15</td><td class="num">2,030</td><td class="num">-0,040</td></tr>
-<tr><td>T5YIFR</td><td>2026-12-15</td><td class="num">2,110</td><td class="num">+0,020</td></tr>
-<tr><td>THREEFYTP10</td><td>2026-12-11</td><td class="num">0,847</td><td class="num">-0,057</td></tr>
-<tr><td>RRPONTSYD</td><td>2026-12-15</td><td class="num">0,332</td><td class="num">+0,003</td></tr>
-<tr><td>SP500</td><td>2026-12-15</td><td class="num">6.893,460</td><td class="num">-91,120</td></tr>
-<tr><td>NASDAQCOM</td><td>2026-12-15</td><td class="num">23.106,430</td><td class="num">-202,320</td></tr>
-</table></div>
+<p class="h2sub">Tidak ada satu pun seri yang menerbitkan cetakan baru sejak refresh terakhir. Semua angka di bawah sama persis dengan sebelumnya, dan itu memang benar, bukan bug.</p>
 <h2 id="s02"><span class="n">02</span>Yang paling penting</h2>
 <p class="h2sub">Warna = artinya untuk aset beresiko, bukan sekadar naik atau turun. Hijau ramah, merah menekan.</p>
 <div class="legend">Tiap kotak punya <b>dua</b> angka perubahan, dan wajar kalau keduanya berbeda arah:<br><b>1 · Panah besar</b> = perubahan dari <b>cetakan resmi sebelumnya</b>. Kalau lembaga resminya belum merilis apa-apa, angka ini tidak bergerak sama sekali, dan itu memang benar.<br><b>2 · Tren 20 hari</b> = arah jangka menengah. <b>Ini yang menentukan warna garis kiri</b>, supaya warnanya tidak berkedip-kedip cuma karena satu hari yang berisik.<br>Jadi garis hijau di sebelah panah merah artinya: turun selama sebulan terakhir, tapi naik di cetakan paling akhir.</div>
@@ -305,8 +289,8 @@ sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendi
 </div>
 <div class="tile neutral">
 <span class="lbl">Bitcoin</span>
-<div class="val">$44,273</div>
-<div class="chg upg">▲ +0.66% <span style="font-weight:400;color:var(--muted)">24 jam</span></div>
+<div class="val">$43,764</div>
+<div class="chg dnb">▼ -3.45% <span style="font-weight:400;color:var(--muted)">24 jam</span></div>
 
 
 <div class="asof">per 2026-12-16 · hari ini<br><span style='opacity:.75'>real-time · CoinGecko</span></div>
@@ -643,7 +627,7 @@ sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendi
 <li><strong>Angka yang gagal ditarik ditampilkan sebagai gagal</strong>, tidak pernah dihilangkan diam-diam, dan tidak pernah diisi dari ingatan.</li>
 </ul>
 </div></details>
-<div class="foot">Dibuat oleh <code>scripts/build_macro_dashboard.py</code> · 2026-12-16 07:04 WIB · sumber otomatis FRED + CoinGecko, sumber manual bertanggal di <code>scripts/macro_manual.json</code> · snapshot mentah tersimpan di <code>raw/macro-data-pulls/snapshots/</code>.<br>Penjelasan konsep lengkap ada di halaman wiki <code>concepts/macro-drivers-of-risk-assets.md</code>.</div>
+<div class="foot">Dibuat oleh <code>scripts/build_macro_dashboard.py</code> · 2026-12-16 11:21 WIB · sumber otomatis FRED + CoinGecko, sumber manual bertanggal di <code>scripts/macro_manual.json</code> · snapshot mentah tersimpan di <code>raw/macro-data-pulls/snapshots/</code>.<br>Penjelasan konsep lengkap ada di halaman wiki <code>concepts/macro-drivers-of-risk-assets.md</code>.</div>
 </div>
 </body>
 </html>
