@@ -1,0 +1,120 @@
+{
+  "pulled_at": "2026-12-19 04:27",
+  "latest_prints": {
+    "DGS5": {
+      "date": "2026-12-17",
+      "value": 4.82
+    },
+    "T10YIE": {
+      "date": "2026-12-18",
+      "value": 2.14
+    },
+    "T5YIFR": {
+      "date": "2026-12-18",
+      "value": 2.15
+    },
+    "CPILFESL": {
+      "date": "2026-11-01",
+      "value": 2.92681
+    },
+    "PCEPI": {
+      "date": "2026-10-01",
+      "value": 3.84459
+    },
+    "PCEPILFE": {
+      "date": "2026-10-01",
+      "value": 3.26112
+    },
+    "CPIENGSL": {
+      "date": "2026-11-01",
+      "value": 14.0672
+    },
+    "CUSR0000SASLE": {
+      "date": "2026-11-01",
+      "value": 3.63751
+    },
+    "PAYEMS": {
+      "date": "2026-11-01",
+      "value": 159209.0
+    },
+    "SAHMREALTIME": {
+      "date": "2026-11-01",
+      "value": -0.03
+    },
+    "DTWEXBGS": {
+      "date": "2026-12-11",
+      "value": 125.1602
+    },
+    "VIXCLS": {
+      "date": "2026-12-17",
+      "value": 20.38
+    },
+    "WALCL": {
+      "date": "2026-12-16",
+      "value": 6749679.0
+    },
+    "SP500": {
+      "date": "2026-12-17",
+      "value": 7196.6
+    },
+    "NASDAQCOM": {
+      "date": "2026-12-17",
+      "value": 24420.18
+    }
+  },
+  "derived": {
+    "sahm": -0.03,
+    "sahm_gap": 0.53,
+    "payems_chg": -6.0,
+    "payems_asof": "2026-11-01",
+    "core_gap": 0.3343099999999999
+  },
+  "regime": {
+    "driver": "unknown",
+    "driver_note": "Korelasi saham-obligasi gagal dihitung.",
+    "labor": "inflation",
+    "labor_note": "Sahm Rule di -0.03, masih jauh di bawah ambang resesi 0,50. Artinya kita di rezim GOOD NEWS IS BAD NEWS: data tenaga kerja yang kuat berarti Fed tidak perlu melunak, dan itu jelek untuk aset beresiko. Data tenaga kerja yang lemah justru dibaca positif.",
+    "credit": "unknown",
+    "credit_note": "Spread HY tidak tersedia."
+  },
+  "coingecko": {
+    "total_mcap": 1766742842169.212,
+    "usdt_mcap": 170052317134,
+    "usdc_mcap": 69307712144,
+    "stable_total": 239360029278,
+    "usdt_dominance": 9.625187835780858,
+    "stable_dominance": 13.548096732861985,
+    "btc_dominance": 53.416370500813535,
+    "btc_price": 46947,
+    "btc_chg24h": 4.97334,
+    "eth_price": 1554.92,
+    "eth_chg24h": 8.89143,
+    "as_of": "2026-12-19"
+  },
+  "errors": {
+    "DFEDTARU": "HTTPError: HTTP Error 403: Forbidden",
+    "EFFR": "HTTPError: HTTP Error 403: Forbidden",
+    "DGS3MO": "HTTPError: HTTP Error 403: Forbidden",
+    "DGS2": "HTTPError: HTTP Error 403: Forbidden",
+    "DGS10": "HTTPError: HTTP Error 403: Forbidden",
+    "DGS30": "HTTPError: HTTP Error 403: Forbidden",
+    "DFII10": "HTTPError: HTTP Error 403: Forbidden",
+    "DFII5": "HTTPError: HTTP Error 403: Forbidden",
+    "T5YIE": "HTTPError: HTTP Error 403: Forbidden",
+    "THREEFYTP10": "HTTPError: HTTP Error 403: Forbidden",
+    "CPIAUCSL": "HTTPError: HTTP Error 403: Forbidden",
+    "CPIUFDSL": "HTTPError: HTTP Error 403: Forbidden",
+    "CUSR0000SAH1": "HTTPError: HTTP Error 403: Forbidden",
+    "CUSR0000SACL1E": "HTTPError: HTTP Error 403: Forbidden",
+    "CPIMEDSL": "HTTPError: HTTP Error 403: Forbidden",
+    "UNRATE": "HTTPError: HTTP Error 403: Forbidden",
+    "ICSA": "HTTPError: HTTP Error 403: Forbidden",
+    "CES0500000003": "HTTPError: HTTP Error 403: Forbidden",
+    "A191RL1Q225SBEA": "HTTPError: HTTP Error 403: Forbidden",
+    "DCOILBRENTEU": "HTTPError: HTTP Error 403: Forbidden",
+    "DCOILWTICO": "HTTPError: HTTP Error 403: Forbidden",
+    "BAMLH0A0HYM2": "HTTPError: HTTP Error 403: Forbidden",
+    "WTREGEN": "HTTPError: HTTP Error 403: Forbidden",
+    "RRPONTSYD": "HTTPError: HTTP Error 403: Forbidden"
+  }
+}
