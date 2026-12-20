@@ -155,7 +155,7 @@ code{background:var(--neutral-bg);padding:.1rem .35rem;border-radius:4px;font-si
 <body>
 <div class="top"><div class="wrap">
 <h1>Dashboard Makro → Aset Beresiko</h1>
-<p class="sub">Ditarik 2026-12-20 04:09 WIB · 39 seri otomatis dari FRED &amp; CoinGecko,
+<p class="sub">Ditarik 2026-12-20 18:40 WIB · 39 seri otomatis dari FRED &amp; CoinGecko,
 sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendiri</p>
 </div></div>
 <nav><div class="navin">
@@ -170,8 +170,8 @@ sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendi
 <p class="big">Rezim pasar sekarang</p>
 <p><strong>Penggerak:</strong> Korelasi saham-obligasi gagal dihitung. <span style='color:var(--muted)'>(korelasi saham vs yield 10y, 20 hari: —)</span></p>
 <p><strong>Ketenagakerjaan:</strong> Sahm Rule tidak tersedia.</p>
-<p><strong>Selera risiko:</strong> Spread kredit mulai bergerak. Layak diawasi.</p>
-<div class="pillrow"><span class="pill warn">HY OAS 3,71%</span></div>
+<p><strong>Selera risiko:</strong> Spread HY tidak tersedia.</p>
+<div class="pillrow"><span class="pill neutral">Net liquidity $5,900 T</span></div>
 </div>
 <h2 id="s01"><span class="n">01</span>Yang berubah sejak refresh terakhir</h2>
 <p class="h2sub">Tidak ada satu pun seri yang menerbitkan cetakan baru sejak refresh terakhir. Semua angka di bawah sama persis dengan sebelumnya, dan itu memang benar, bukan bug.</p>
@@ -179,50 +179,50 @@ sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendi
 <p class="h2sub">Warna = artinya untuk aset beresiko, bukan sekadar naik atau turun. Hijau ramah, merah menekan.</p>
 <div class="legend">Tiap kotak punya <b>dua</b> angka perubahan, dan wajar kalau keduanya berbeda arah:<br><b>1 · Panah besar</b> = perubahan dari <b>cetakan resmi sebelumnya</b>. Kalau lembaga resminya belum merilis apa-apa, angka ini tidak bergerak sama sekali, dan itu memang benar.<br><b>2 · Tren 20 hari</b> = arah jangka menengah. <b>Ini yang menentukan warna garis kiri</b>, supaya warnanya tidak berkedip-kedip cuma karena satu hari yang berisik.<br>Jadi garis hijau di sebelah panah merah artinya: turun selama sebulan terakhir, tapi naik di cetakan paling akhir.</div>
 <div class="tiles">
-<div class="tile fail">
-<span class="lbl">Suku bunga Fed (batas atas)</span>
-<div class="val">gagal</div>
-
-
-
-<div class="asof">seri tidak berhasil ditarik</div>
-<div class="means">Cek bagian 09.</div>
-</div>
 <div class="tile bad">
+<span class="lbl">Suku bunga Fed (batas atas)</span>
+<div class="val">4,25%</div>
+<div class="chg flat">= tidak berubah dari cetakan sebelumnya</div>
+<svg class="spark" viewBox="0 0 104 26" width="104" height="26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,24.0 1.8,24.0 3.5,24.0 5.3,24.0 7.1,24.0 8.8,24.0 10.6,24.0 12.3,24.0 14.1,24.0 15.9,24.0 17.6,24.0 19.4,24.0 21.2,24.0 22.9,24.0 24.7,24.0 26.4,24.0 28.2,24.0 30.0,24.0 31.7,24.0 33.5,24.0 35.3,24.0 37.0,24.0 38.8,24.0 40.5,24.0 42.3,24.0 44.1,24.0 45.8,24.0 47.6,24.0 49.4,24.0 51.1,24.0 52.9,24.0 54.6,24.0 56.4,24.0 58.2,24.0 59.9,24.0 61.7,24.0 63.5,24.0 65.2,24.0 67.0,24.0 68.7,24.0 70.5,24.0 72.3,24.0 74.0,24.0 75.8,24.0 77.6,24.0 79.3,24.0 81.1,24.0 82.8,24.0 84.6,24.0 86.4,2.0 88.1,2.0 89.9,2.0 91.7,2.0 93.4,2.0 95.2,2.0 96.9,2.0 98.7,2.0 100.5,2.0 102.2,2.0 104.0,2.0" fill="none" stroke="var(--bad)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/><circle cx="104.0" cy="2.0" r="2.1" fill="var(--bad)"/></svg>
+<div class="w20">tren 20 hari: ▲ +0,25% <span class="tag bad">menekan</span></div>
+<div class="asof">per 2026-12-20 · hari ini<br><span style='opacity:.75'>harian · target FOMC</span></div>
+<div class="means">Harga uang paling dasar. Semua yield lain digantung dari sini.</div>
+</div>
+<div class="tile fail">
 <span class="lbl">Yield 2 tahun</span>
-<div class="val">4,81%</div>
-<div class="chg up">▲ +0,10% <span style="font-weight:400;color:var(--muted)">vs cetakan lalu · 1 hari</span></div>
-<svg class="spark" viewBox="0 0 104 26" width="104" height="26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,12.0 1.8,5.3 3.5,4.4 5.3,7.3 7.1,2.0 8.8,3.4 10.6,3.9 12.3,8.7 14.1,6.3 15.9,5.8 17.6,8.2 19.4,9.2 21.2,10.1 22.9,7.7 24.7,8.2 26.4,6.8 28.2,9.2 30.0,10.6 31.7,9.2 33.5,8.2 35.3,7.3 37.0,14.9 38.8,13.0 40.5,13.5 42.3,12.5 44.1,14.0 45.8,16.8 47.6,19.2 49.4,17.8 51.1,16.8 52.9,18.3 54.6,24.0 56.4,21.6 58.2,19.2 59.9,11.1 61.7,4.9 63.5,3.9 65.2,6.3 67.0,7.7 68.7,7.7 70.5,9.7 72.3,15.9 74.0,15.9 75.8,15.9 77.6,16.8 79.3,13.0 81.1,10.6 82.8,5.8 84.6,4.9 86.4,4.9 88.1,8.2 89.9,8.2 91.7,6.3 93.4,8.7 95.2,8.7 96.9,10.6 98.7,11.6 100.5,14.0 102.2,12.0 104.0,7.3" fill="none" stroke="var(--bad)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/><circle cx="104.0" cy="7.3" r="2.1" fill="var(--bad)"/></svg>
-<div class="w20">tren 20 hari: ▲ +0,01% <span class="tag bad">menekan</span></div>
-<div class="asof">per 2026-12-17 · 3 hari lalu<br><span style='opacity:.75'>harian · lag ~2 hari</span></div>
-<div class="means">Cerminan ekspektasi kebijakan Fed 1-2 tahun ke depan. Kalau ini naik, pasar sedang menghargai kenaikan bunga.</div>
+<div class="val">gagal</div>
+
+
+
+<div class="asof">seri tidak berhasil ditarik</div>
+<div class="means">Cek bagian 09.</div>
 </div>
-<div class="tile fail">
+<div class="tile good">
 <span class="lbl">Yield 10 tahun</span>
-<div class="val">gagal</div>
-
-
-
-<div class="asof">seri tidak berhasil ditarik</div>
-<div class="means">Cek bagian 09.</div>
+<div class="val">4,99%</div>
+<div class="chg up">▲ +0,09% <span style="font-weight:400;color:var(--muted)">vs cetakan lalu · 1 hari</span></div>
+<svg class="spark" viewBox="0 0 104 26" width="104" height="26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,18.4 1.8,11.4 3.5,8.1 5.3,8.6 7.1,5.3 8.8,4.3 10.6,2.9 12.3,5.3 14.1,3.4 15.9,2.0 17.6,3.9 19.4,3.4 21.2,6.2 22.9,5.3 24.7,6.7 26.4,7.6 28.2,11.8 30.0,12.3 31.7,9.5 33.5,10.9 35.3,10.4 37.0,18.4 38.8,16.5 40.5,16.5 42.3,17.0 44.1,14.2 45.8,17.4 47.6,19.3 49.4,20.7 51.1,18.9 52.9,21.2 54.6,24.0 56.4,23.1 58.2,22.1 59.9,17.4 61.7,11.8 63.5,9.5 65.2,10.9 67.0,11.8 68.7,13.2 70.5,14.6 72.3,20.3 74.0,20.3 75.8,20.7 77.6,23.5 79.3,19.3 81.1,19.8 82.8,13.7 84.6,13.2 86.4,12.8 88.1,16.0 89.9,16.0 91.7,16.0 93.4,20.3 95.2,19.8 96.9,22.1 98.7,23.1 100.5,24.0 102.2,21.2 104.0,17.0" fill="none" stroke="var(--bad)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/><circle cx="104.0" cy="17.0" r="2.1" fill="var(--bad)"/></svg>
+<div class="w20">tren 20 hari: ▼ -0,08% <span class="tag good">ramah</span></div>
+<div class="asof">per 2026-12-17 · 3 hari lalu<br><span style='opacity:.75'>harian · lag ~2 hari</span></div>
+<div class="means">Benchmark global. Campuran pertumbuhan, inflasi, dan premi jangka. Perlu dipecah dulu sebelum dinilai, lihat bagian 03.</div>
 </div>
-<div class="tile fail">
+<div class="tile good">
 <span class="lbl">Yield 30 tahun</span>
-<div class="val">gagal</div>
-
-
-
-<div class="asof">seri tidak berhasil ditarik</div>
-<div class="means">Cek bagian 09.</div>
+<div class="val">5,38%</div>
+<div class="chg up">▲ +0,08% <span style="font-weight:400;color:var(--muted)">vs cetakan lalu · 1 hari</span></div>
+<svg class="spark" viewBox="0 0 104 26" width="104" height="26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,21.4 1.8,15.8 3.5,12.2 5.3,11.2 7.1,7.6 8.8,6.1 10.6,3.5 12.3,5.1 14.1,4.0 15.9,2.5 17.6,3.5 19.4,2.0 21.2,5.6 22.9,5.6 24.7,7.6 26.4,9.7 28.2,14.3 30.0,14.3 31.7,11.7 33.5,14.8 35.3,14.8 37.0,21.4 38.8,19.4 40.5,20.4 42.3,20.9 44.1,17.3 45.8,19.9 47.6,20.4 49.4,22.0 51.1,19.9 52.9,22.0 54.6,23.5 56.4,23.0 58.2,23.0 59.9,18.4 61.7,14.3 63.5,12.2 65.2,12.7 67.0,12.7 68.7,15.3 70.5,15.8 72.3,20.4 74.0,21.4 75.8,20.9 77.6,24.0 79.3,19.4 81.1,20.4 82.8,15.3 84.6,14.8 86.4,14.8 88.1,17.3 89.9,17.3 91.7,16.8 93.4,20.4 95.2,20.9 96.9,23.0 98.7,24.0 100.5,24.0 102.2,20.9 104.0,16.8" fill="none" stroke="var(--bad)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/><circle cx="104.0" cy="16.8" r="2.1" fill="var(--bad)"/></svg>
+<div class="w20">tren 20 hari: ▼ -0,03% <span class="tag good">ramah</span></div>
+<div class="asof">per 2026-12-17 · 3 hari lalu<br><span style='opacity:.75'>harian · lag ~2 hari</span></div>
+<div class="means">Paling sedikit soal Fed, paling banyak soal kepercayaan fiskal dan banjir penerbitan utang.</div>
 </div>
-<div class="tile fail">
+<div class="tile good">
 <span class="lbl">Yield RIIL 10 tahun</span>
-<div class="val">gagal</div>
-
-
-
-<div class="asof">seri tidak berhasil ditarik</div>
-<div class="means">Cek bagian 09.</div>
+<div class="val">2,86%</div>
+<div class="chg up">▲ +0,05% <span style="font-weight:400;color:var(--muted)">vs cetakan lalu · 1 hari</span></div>
+<svg class="spark" viewBox="0 0 104 26" width="104" height="26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,22.1 1.8,13.9 3.5,8.3 5.3,9.5 7.1,5.1 8.8,4.5 10.6,3.3 12.3,6.4 14.1,3.9 15.9,2.0 17.6,4.5 19.4,3.9 21.2,7.0 22.9,4.5 24.7,6.4 26.4,8.9 28.2,12.7 30.0,15.2 31.7,11.4 33.5,13.3 35.3,13.9 37.0,21.5 38.8,20.2 40.5,20.2 42.3,21.5 44.1,19.6 45.8,22.1 47.6,24.0 49.4,22.7 51.1,20.9 52.9,21.5 54.6,24.0 56.4,22.1 58.2,20.2 59.9,12.7 61.7,7.7 63.5,4.5 65.2,3.9 67.0,5.8 68.7,6.4 70.5,6.4 72.3,13.3 74.0,12.1 75.8,12.1 77.6,15.8 79.3,12.1 81.1,12.7 82.8,6.4 84.6,4.5 86.4,2.0 88.1,5.1 89.9,5.8 91.7,6.4 93.4,10.8 95.2,11.4 96.9,12.1 98.7,12.7 100.5,13.3 102.2,10.8 104.0,7.7" fill="none" stroke="var(--bad)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/><circle cx="104.0" cy="7.7" r="2.1" fill="var(--bad)"/></svg>
+<div class="w20">tren 20 hari: ▼ -0,02% <span class="tag good">ramah</span></div>
+<div class="asof">per 2026-12-17 · 3 hari lalu<br><span style='opacity:.75'>harian · lag ~2 hari</span></div>
+<div class="means">Yield nominal dikurangi ekspektasi inflasi. INI angka paling penting di seluruh halaman untuk crypto dan emas. Naik = uang benar-benar jadi mahal.</div>
 </div>
 <div class="tile fail">
 <span class="lbl">Term premium 10 tahun</span>
@@ -233,23 +233,23 @@ sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendi
 <div class="asof">seri tidak berhasil ditarik</div>
 <div class="means">Cek bagian 09.</div>
 </div>
-<div class="tile fail">
+<div class="tile good">
 <span class="lbl">Core CPI (YoY)</span>
+<div class="val">2,93%</div>
+<div class="chg up">▲ +0,36% <span style="font-weight:400;color:var(--muted)">vs cetakan lalu · 61 hari</span></div>
+<svg class="spark" viewBox="0 0 104 26" width="104" height="26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,2.0 3.2,3.5 6.5,2.7 9.8,5.6 13.0,9.2 16.2,11.2 19.5,11.8 22.8,10.9 26.0,11.0 29.2,10.7 32.5,10.9 35.8,12.0 39.0,11.0 42.2,13.2 45.5,18.4 48.8,18.9 52.0,19.0 55.2,16.8 58.5,14.5 61.8,13.6 65.0,15.1 68.2,21.6 71.5,20.9 74.8,23.0 78.0,23.6 81.2,21.6 84.5,19.4 87.8,18.1 91.0,22.1 94.2,23.7 97.5,24.0 100.8,22.1 104.0,16.5" fill="none" stroke="var(--good)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/><circle cx="104.0" cy="16.5" r="2.1" fill="var(--good)"/></svg>
+<div class="w20">tren 20 hari: ▼ -0,36% <span class="tag good">ramah</span></div>
+<div class="asof">data bulan November 2026<br><span style='opacity:.75'>bulanan · rilis ~tgl 11</span></div>
+<div class="means">Inflasi tanpa energi dan pangan. Ini yang direaksi Fed, karena suku bunga tidak bisa memproduksi minyak.</div>
+</div>
+<div class="tile fail">
+<span class="lbl">Core PCE (YoY)</span>
 <div class="val">gagal</div>
 
 
 
 <div class="asof">seri tidak berhasil ditarik</div>
 <div class="means">Cek bagian 09.</div>
-</div>
-<div class="tile bad">
-<span class="lbl">Core PCE (YoY)</span>
-<div class="val">3,26%</div>
-<div class="chg up">▲ +0,12% <span style="font-weight:400;color:var(--muted)">vs cetakan lalu · 30 hari</span></div>
-<svg class="spark" viewBox="0 0 104 26" width="104" height="26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,3.2 3.2,4.6 6.3,5.6 9.5,9.7 12.6,16.2 15.8,17.2 18.9,16.3 22.1,13.3 25.2,15.3 28.4,13.2 31.5,14.2 34.7,13.3 37.8,16.2 41.0,15.8 44.1,24.0 47.3,20.4 50.4,16.9 53.6,15.7 56.7,15.2 59.9,14.9 63.0,16.0 66.2,19.5 69.3,19.0 72.5,14.3 75.6,12.2 78.8,11.5 81.9,6.9 85.1,7.6 88.2,5.1 91.4,8.9 94.5,10.4 97.7,8.8 100.8,5.7 104.0,2.0" fill="none" stroke="var(--bad)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/><circle cx="104.0" cy="2.0" r="2.1" fill="var(--bad)"/></svg>
-<div class="w20">tren 20 hari: ▲ +0,44% <span class="tag bad">menekan</span></div>
-<div class="asof">data bulan Oktober 2026<br><span style='opacity:.75'>bulanan · rilis akhir bulan</span></div>
-<div class="means">Target RESMI Fed, bukan CPI. Kalau ini dan core CPI berbeda arah, yang menang PCE.</div>
 </div>
 <div class="tile fail">
 <span class="lbl">Minyak WTI</span>
@@ -260,8 +260,17 @@ sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendi
 <div class="asof">seri tidak berhasil ditarik</div>
 <div class="means">Cek bagian 09.</div>
 </div>
-<div class="tile fail">
+<div class="tile good">
 <span class="lbl">GDP riil (QoQ tahunan)</span>
+<div class="val">4,3%</div>
+<div class="chg dn">▲ +2,1% <span style="font-weight:400;color:var(--muted)">vs cetakan lalu · 91 hari</span></div>
+<svg class="spark" viewBox="0 0 104 26" width="104" height="26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,17.2 10.4,5.7 20.8,7.8 31.2,12.0 41.6,24.0 52.0,3.6 62.4,4.1 72.8,23.5 83.2,11.4 93.6,13.0 104.0,2.0" fill="none" stroke="var(--good)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/><circle cx="104.0" cy="2.0" r="2.1" fill="var(--good)"/></svg>
+
+<div class="asof">data kuartal Q3 2026<br><span style='opacity:.75'>kuartalan · paling lambat</span></div>
+<div class="means">Paling terlambat dari semua data di sini. Berguna sebagai konfirmasi, bukan sinyal.</div>
+</div>
+<div class="tile fail">
+<span class="lbl">Indeks dolar (broad Fed)</span>
 <div class="val">gagal</div>
 
 
@@ -269,18 +278,9 @@ sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendi
 <div class="asof">seri tidak berhasil ditarik</div>
 <div class="means">Cek bagian 09.</div>
 </div>
-<div class="tile bad">
-<span class="lbl">Indeks dolar (broad Fed)</span>
-<div class="val">125,16</div>
-<div class="chg dn">▼ -0,04 <span style="font-weight:400;color:var(--muted)">vs cetakan lalu · 1 hari</span></div>
-<svg class="spark" viewBox="0 0 104 26" width="104" height="26" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,24.0 1.8,22.5 3.5,21.9 5.3,22.3 7.1,21.6 8.8,19.8 10.6,18.3 12.3,19.1 14.1,17.8 15.9,16.6 17.6,16.8 19.4,14.0 21.2,15.4 22.9,15.8 24.7,17.1 26.4,15.8 28.2,15.2 30.0,14.6 31.7,15.2 33.5,13.2 35.3,14.7 37.0,15.3 38.8,15.6 40.5,16.3 42.3,15.5 44.1,15.5 45.8,15.6 47.6,14.6 49.4,14.4 51.1,13.7 52.9,14.1 54.6,14.4 56.4,15.4 58.2,13.9 59.9,15.3 61.7,14.9 63.5,13.6 65.2,14.4 67.0,12.8 68.7,11.3 70.5,10.9 72.3,10.2 74.0,11.1 75.8,9.2 77.6,7.9 79.3,7.6 81.1,6.1 82.8,6.2 84.6,5.9 86.4,6.3 88.1,5.0 89.9,5.2 91.7,4.8 93.4,4.1 95.2,4.2 96.9,4.2 98.7,3.6 100.5,4.3 102.2,2.0 104.0,2.2" fill="none" stroke="var(--bad)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/><circle cx="104.0" cy="2.2" r="2.1" fill="var(--bad)"/></svg>
-<div class="w20">tren 20 hari: ▲ +2,62 <span class="tag bad">menekan</span></div>
-<div class="asof">per 2026-12-11 · 9 hari lalu<br><span style='opacity:.75'>harian · lag ~3 hari</span></div>
-<div class="means">Bukan DXY. Ini indeks dolar versi Fed, bobotnya lebih luas. Dolar kuat = kondisi keuangan global mengetat = jelek untuk crypto dan emerging market.</div>
-</div>
 <div class="tile neutral">
 <span class="lbl">USDT dominance</span>
-<div class="val">9.70%</div>
+<div class="val">9.84%</div>
 <div class="chg flat">real-time, tanpa cetakan sebelumnya</div>
 
 
@@ -289,32 +289,30 @@ sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendi
 </div>
 <div class="tile neutral">
 <span class="lbl">Bitcoin</span>
-<div class="val">$46,404</div>
-<div class="chg dnb">▼ -1.13% <span style="font-weight:400;color:var(--muted)">24 jam</span></div>
+<div class="val">$46,748</div>
+<div class="chg dnb">▼ -0.05% <span style="font-weight:400;color:var(--muted)">24 jam</span></div>
 
 
 <div class="asof">per 2026-12-20 · hari ini<br><span style='opacity:.75'>real-time · CoinGecko</span></div>
 <div class="means">Sisi aset. Ada di sini supaya bacaan makro di atas bisa dinilai benar atau salah belakangan, bukan cuma jadi cerita.</div>
 </div>
 </div>
-<div class="concl neutral"><div class="ct">Kesimpulan bagian ini</div><div class="cb"><p><strong>Yang menekan:</strong> spread kredit melebar, dolar menguat.<br><strong>Yang mendukung:</strong> minyak turun.</p><p><strong>Bacaan keseluruhan:</strong> campuran, tidak ada arah dominan. Di kondisi begini, pergerakan besar biasanya datang dari posisi pasar yang terlalu satu sisi, bukan dari makro. Lihat bagian 07.</p></div></div>
+<div class="concl good"><div class="ct">Kesimpulan bagian ini</div><div class="cb"><p><strong>Yang menekan:</strong> tidak ada.<br><strong>Yang mendukung:</strong> yield riil turun 2 bps sebulan, net liquidity naik.</p><p><strong>Bacaan keseluruhan:</strong> condong ramah untuk aset beresiko, tapi tetap cek bagian 03 dan 06 sebelum menyimpulkan.</p></div></div>
 <h2 id="s03"><span class="n">03</span>Obligasi, yield, dan premi</h2>
 <p class="h2sub">Bagian ini menjawab satu pertanyaan: kenaikan yield yang sedang terjadi itu jenis yang sehat atau yang beracun? Jawabannya ada di kotak tepat di bawah ini, bukan disuruh cari sendiri.</p>
 <div class="concl neutral"><div class="ct">Jawabannya: searah atau berlawanan?</div><div class="cb"><p>Korelasi saham-obligasi gagal dihitung, jadi pertanyaan searah/berlawanan tidak bisa dijawab pada run ini.</p></div></div>
 <details open><summary>Bentuk kurva sekarang</summary><div class="dbody">
 <div class="scroll"><table><tr><th>Spread</th><th class="num">Sekarang</th><th>Artinya</th></tr>
+<tr><td>3bln → 10y</td><td class="num">+59 bps</td><td>Versi yang paling dipercaya periset Fed sebagai indikator resesi.</td></tr>
 </table></div>
-<p style="margin-top:1rem"><strong>Ujung mana yang sebenarnya bergerak</strong> (perubahan 20 hari terakhir):</p>
-<div class="scroll"><table><tr><th>Tenor</th><th class="num">Perubahan 20 hari</th></tr>
-<tr><td>2 tahun</td><td class="num">+1 bps</td></tr>
-</table></div>
-<p style="color:var(--muted);font-size:.85rem">Ini tabel terpenting di bagian ini. Kalau CPI keluar panas, yang meledak duluan 2 tahun. Kalau lelang Treasury 30 tahun sepi peminat, yang meledak 30 tahun sementara 2 tahun diam. Berita utamanya sama-sama "yield naik", artinya untuk portofoliomu jauh berbeda.</p>
 <p style="color:var(--muted);font-size:.85rem">Kamus: <em>bull</em> = level yield turun, <em>bear</em> = level naik. <em>Steepener</em> = spread melebar, <em>flattener</em> = menyempit. <em>Twist</em> = dua ujung bergerak berlawanan, jadi tidak bisa disebut bull maupun bear.</p>
 <ul><li><strong>Bull steepener</strong> · ujung pendek turun lebih cepat. Pemotongan bunga sedang dihargai. Awalnya risk-on, tapi sering juga sinyal resesi mendekat.</li><li><strong>Bear steepener</strong> · ujung panjang naik. Premi jangka dan fiskal. Jelek.</li><li><strong>Bear flattener</strong> · ujung pendek naik. Kenaikan bunga sedang dihargai. Jelek untuk growth dan crypto.</li><li><strong>Bull flattener</strong> · ujung panjang turun. Campuran, sering karena ekspektasi pertumbuhan melemah.</li></ul>
 </div></details>
 <details><summary>Pecah yield 10 tahun: sehat atau beracun?</summary><div class="dbody">
 <p>Yield nominal itu penjumlahan. Kalau tidak dipecah, kamu tidak bisa tahu kenaikannya jenis apa:</p>
 <div class="scroll"><table><tr><th>Komponen</th><th class="num">Nilai</th><th class="num">Per tanggal</th><th>Kalau naik</th></tr>
+<tr><td>Yield nominal 10y</td><td class="num">4,99%</td><td class="num">2026-12-17</td><td>hasil penjumlahan di bawah</td></tr>
+<tr><td>→ Yield riil (TIPS)</td><td class="num">2,86%</td><td class="num">2026-12-17</td><td>Uang jadi mahal. Menekan semua aset beresiko, paling keras ke crypto.</td></tr>
 <tr><td>→ Ekspektasi inflasi (breakeven)</td><td class="num">2,14%</td><td class="num">2026-12-18</td><td>Pasar mulai tidak percaya inflasi terkendali. Kalau tembus 3%, seluruh kalkulasi Fed berubah.</td></tr>
 </table></div>
 <p><strong>Contoh nyata dari vault ini, 17 Agustus 2026:</strong> yield 30 tahun menembus 5,31%, tertinggi sejak 2007, <em>padahal peluang hike September datar di sekitar 30%</em>. Jadi penyebabnya bukan jalur suku bunga sama sekali, tapi penerbitan utang besar-besaran, defisit, tarif, dan biaya energi dari kebuntuan Hormuz. Itu tipe kenaikan yield paling beracun untuk aset beresiko, karena bukan cerita pertumbuhan, murni harga risiko.</p>
@@ -322,66 +320,58 @@ sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendi
 </div></details>
 <details><summary>Apa yang menggerakkan tiap tenor</summary><div class="dbody">
 <div class="scroll"><table><tr><th>Tenor</th><th class="num">Sekarang</th><th>Digerakkan terutama oleh</th></tr>
-<tr><td><strong>T-Bill 3 bulan</strong></td><td class="num">—</td><td>Hampir murni suku bunga Fed saat ini. Nyaris tidak punya opini sendiri, dia mengikuti.</td></tr>
-<tr><td><strong>2 tahun</strong></td><td class="num">4,81%</td><td>Ekspektasi Fed 1-2 tahun ke depan. Paling reaktif ke data inflasi, data tenaga kerja, dan omongan pejabat Fed.</td></tr>
+<tr><td><strong>T-Bill 3 bulan</strong></td><td class="num">4,40%</td><td>Hampir murni suku bunga Fed saat ini. Nyaris tidak punya opini sendiri, dia mengikuti.</td></tr>
+<tr><td><strong>2 tahun</strong></td><td class="num">—</td><td>Ekspektasi Fed 1-2 tahun ke depan. Paling reaktif ke data inflasi, data tenaga kerja, dan omongan pejabat Fed.</td></tr>
 <tr><td><strong>5 tahun</strong></td><td class="num">—</td><td>Titik paling sensitif ke perubahan jalur kebijakan jangka menengah.</td></tr>
-<tr><td><strong>10 tahun</strong></td><td class="num">—</td><td>Campuran pertumbuhan + inflasi + premi jangka. Benchmark yang dipakai menghargai hampir semua aset.</td></tr>
-<tr><td><strong>30 tahun</strong></td><td class="num">—</td><td>Paling sedikit soal Fed. Didorong defisit, ukuran lelang, hasil lelang, dan kredibilitas fiskal jangka panjang.</td></tr>
+<tr><td><strong>10 tahun</strong></td><td class="num">4,99%</td><td>Campuran pertumbuhan + inflasi + premi jangka. Benchmark yang dipakai menghargai hampir semua aset.</td></tr>
+<tr><td><strong>30 tahun</strong></td><td class="num">5,38%</td><td>Paling sedikit soal Fed. Didorong defisit, ukuran lelang, hasil lelang, dan kredibilitas fiskal jangka panjang.</td></tr>
 </table></div>
 <p>Jadi kalau CPI keluar panas: yang meledak duluan 2 tahun. Kalau lelang Treasury 30 tahun sepi peminat: yang meledak 30 tahun sementara 2 tahun diam. Dua kejadian itu punya arti yang sangat berbeda untuk portofoliomu, walaupun berita utamanya sama-sama 'yield naik'.</p>
 </div></details>
 <h2 id="s04"><span class="n">04</span>Inflasi</h2>
 <p class="h2sub">Current di kiri, dan perkiraan arah berikutnya di kanan.</p>
 <div class="tiles">
-<div class="tile bad">
-<span class="lbl">Headline PCE (YoY)</span>
-<div class="val">3.84%</div>
-<div class="chg up">▲ +0,18pp <span style="font-weight:400;color:var(--muted)">vs cetakan lalu · 30 hari</span></div>
+<div class="tile neutral">
+<span class="lbl">Headline CPI (YoY)</span>
+<div class="val">3.73%</div>
+<div class="chg up">▲ +0,02pp <span style="font-weight:400;color:var(--muted)">vs cetakan lalu · 30 hari</span></div>
 
 
-<div class="asof">data bulan Oktober 2026<br><span style='opacity:.75'>bulanan</span></div>
-<div class="means">Versi BEA. Bobot beda dari CPI dan memperbolehkan substitusi.</div>
+<div class="asof">data bulan November 2026<br><span style='opacity:.75'>bulanan</span></div>
+<div class="means">Termasuk energi dan pangan. Berisik. Ini yang dikutip media.</div>
 </div>
 <div class="tile bad">
-<span class="lbl">Core PCE (YoY)</span>
-<div class="val">3.26%</div>
-<div class="chg up">▲ +0,12pp <span style="font-weight:400;color:var(--muted)">vs cetakan lalu · 30 hari</span></div>
+<span class="lbl">Core CPI (YoY)</span>
+<div class="val">2.93%</div>
+<div class="chg up">▲ +0,36pp <span style="font-weight:400;color:var(--muted)">vs cetakan lalu · 30 hari</span></div>
 
 
-<div class="asof">data bulan Oktober 2026<br><span style='opacity:.75'>bulanan</span></div>
-<div class="means">TARGET RESMI Fed. Kalau bertentangan dengan core CPI, ini yang menang.</div>
+<div class="asof">data bulan November 2026<br><span style='opacity:.75'>bulanan</span></div>
+<div class="means">Tanpa energi dan pangan. Ini yang direaksi Fed.</div>
 </div>
 </div>
 <h3 class="h3">Apa yang sebenarnya mendorong angka itu</h3>
 <p class="h2sub">CPI bukan satu angka, dia keranjang belanja. Ini isi keranjangnya, diurutkan dari yang paling menekan ke atas. Kolom terakhir memberi tahu komponen itu sedang memanas atau mendingin selama 3 bulan terakhir.</p>
 <div class="scroll"><table><tr><th>Komponen</th><th class="num">YoY</th><th class="num">Tren 3 bulan</th><th>Perannya</th></tr>
-<tr><td><strong>Energi</strong></td><td class="num">+14,07%</td><td class="num"><span class="tag good">mendingin</span></td><td>Paling liar, bisa naik-turun puluhan persen. Ini yang bikin headline beda jauh dari core. Fed sengaja mengabaikannya karena suku bunga tidak bisa menambah pasokan minyak.</td></tr>
-<tr><td><strong>Sewa/tempat tinggal</strong></td><td class="num">+3,71%</td><td class="num"><span class="tag bad">memanas</span></td><td>Bobotnya paling besar di keranjang dan paling lambat bergerak. Kalau ini masih tinggi, core tidak bisa turun cepat walaupun minyak jatuh.</td></tr>
+<tr><td><strong>Jasa (di luar energi)</strong></td><td class="num">+3,64%</td><td class="num"><span class="tag bad">memanas</span></td><td>Bagian paling lengket, digerakkan upah. Ini yang benar-benar dipelototi pejabat Fed, sering disebut supercore.</td></tr>
 <tr><td><strong>Kesehatan</strong></td><td class="num">+1,62%</td><td class="num"><span class="tag neutral">datar</span></td><td>Bergerak lambat, bobotnya jauh lebih besar di PCE daripada di CPI. Ini salah satu sebab kenapa dua ukuran itu bisa berbeda.</td></tr>
-<tr><td><strong>Barang inti</strong></td><td class="num">+0,70%</td><td class="num"><span class="tag neutral">datar</span></td><td>Barang non-pangan non-energi. Biasanya yang pertama selesai berinflasi setelah rantai pasok normal.</td></tr>
 </table></div>
-<div class="concl neutral"><div class="ct">Kesimpulan bagian ini</div><div class="cb"><p><strong>Perkiraan arah cetakan berikutnya (analisa sendiri, bukan dari FedWatch).</strong> Yang masuk CPI itu rata-rata bulanan dibanding bulan yang sama tahun lalu, bukan harga spot. Brent rata-rata 93,8 bulan ini melawan 62,5 setahun lalu, jadi basis tahunannya +49,9%. Bulan sebelumnya +49,9%. Angka ini praktis tidak berubah, jadi energi kemungkinan tidak menambah maupun mengurangi tekanan berarti di cetakan berikutnya. Catatan jujur: data minyak FRED tertinggal sekitar seminggu, dan bulan berjalan belum lengkap, jadi ini estimasi arah, bukan ramalan angka.</p></div></div>
+<div class="concl neutral"><div class="ct">Kesimpulan bagian ini</div><div class="cb"><p><strong>Kenapa headline dan core berbeda.</strong> Headline CPI 3,73%, core 2,93%, selisih +0,81 poin. Ini pola khas guncangan pasokan energi yang <strong>belum</strong> merembes ke harga-harga lain. Dan itu penting, karena Fed bereaksi ke core, bukan headline: suku bunga tidak bisa memproduksi minyak.</p></div></div>
 <details><summary>Apa yang menentukan cetakan inflasi berikutnya</summary><div class="dbody">
 <p>Karena FedWatch tidak menerbitkan ramalan CPI, ini analisa dari komponen pembentuknya:</p>
-<ul>
-<li><strong>Energi</strong> · Brent 83.33 per 2026-12-15. 20 hari lalu 92.94 (-9.61). Setahun lalu sekitar 60.69, jadi basis tahunannya +37.3%. Yang masuk CPI itu <strong>rata-rata bulanan terhadap bulan yang sama tahun lalu</strong>, bukan level spot dan bukan lonjakan sesaat. Lonjakan yang bolak-balik dalam seminggu hampir tidak menggerakkan angka bulanan.</li>
-<li><strong>Jasa dan sewa</strong> · komponen paling lengket dan paling menentukan core. Bergerak lambat, jadi perubahan mendadak di core biasanya bukan dari sini.</li>
-<li><strong>Upah</strong> · lihat average hourly earnings di bagian 05. Kalau upah melandai, tekanan ke inflasi jasa ikut melandai dengan jeda beberapa bulan.</li>
-<li><strong>Ekspektasi</strong> · breakeven 10 tahun 2.14% dan 5y5y forward Selama dua angka ini menempel di sekitar 2%, pasar menganggap lonjakan inflasi bersifat sementara, dan itulah yang mengizinkan Fed menahan bunga. Kalau keduanya merangkak ke 3%, seluruh kalkulasi berbalik ke arah kenaikan bunga apapun penyebab inflasinya.</li>
-</ul>
 <p><strong>Peringatan lag:</strong> seri minyak FRED tertinggal sekitar seminggu dari waktu nyata. Vault ini pernah salah baca justru karena itu pada 29 Juli 2026, waktu seluruh cerita berbalik di dalam minggu yang tidak terlihat. Jangan pernah pakai angka minyak dari sini di hari keputusan Fed tanpa cek berita.</p>
 </div></details>
 <h2 id="s05"><span class="n">05</span>Ketenagakerjaan &amp; pertumbuhan</h2>
 <p class="h2sub">Sahm Rule tidak tersedia.</p>
 <div class="tiles">
 <div class="tile good">
-<span class="lbl">Initial jobless claims</span>
-<div class="val">181,000</div>
-<div class="chg dn">▼ -14.000 <span style="font-weight:400;color:var(--muted)">vs cetakan lalu · 7 hari</span></div>
+<span class="lbl">Tingkat pengangguran</span>
+<div class="val">4.0%</div>
+<div class="chg dn">▼ -0,1pp <span style="font-weight:400;color:var(--muted)">vs cetakan lalu · 30 hari</span></div>
 
 
-<div class="asof">minggu 2026-12-12<br><span style='opacity:.75'>MINGGUAN · tiap Kamis</span></div>
-<div class="means">Data ketenagakerjaan paling cepat yang ada. Kalau mau tahu duluan sebelum yang lain, ini tempatnya.</div>
+<div class="asof">data bulan November 2026<br><span style='opacity:.75'>bulanan</span></div>
+<div class="means">Di rezim sekarang, pengangguran naik = resesi, dan itu jelek.</div>
 </div>
 <div class="tile good">
 <span class="lbl">Pertumbuhan upah (YoY)</span>
@@ -392,12 +382,30 @@ sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendi
 <div class="asof">data bulan November 2026<br><span style='opacity:.75'>bulanan</span></div>
 <div class="means">Jalur utama inflasi jasa. Upah melandai = tekanan inflasi ikut melandai.</div>
 </div>
+<div class="tile neutral">
+<span class="lbl">GDP riil (QoQ tahunan)</span>
+<div class="val">4.3%</div>
+<div class="chg dn">▲ +2,1pp <span style="font-weight:400;color:var(--muted)">vs cetakan lalu · 90 hari</span></div>
+
+
+<div class="asof">data kuartal Q3 2026<br><span style='opacity:.75'>KUARTALAN · paling lambat</span></div>
+<div class="means">Paling terlambat dari semua. Untuk gambaran real-time, pakai Atlanta Fed GDPNow.</div>
 </div>
-<div class="concl neutral"><div class="ct">Kesimpulan bagian ini</div><div class="cb"><p><strong>Datanya sekarang:</strong> klaim awal 181,000. Kombinasi ini condong <strong>kuat</strong>, dan di rezim sekarang itu berarti Fed tidak terdesak melunak, jadi <strong>menekan</strong> aset beresiko.</p><p><strong>Kalau mau tahu duluan:</strong> klaim awal keluar tiap Kamis dan itu data ketenagakerjaan tercepat yang ada. NFP baru Jumat pertama tiap bulan, pengangguran ikut di situ, dan JOLTS paling lambat. ADP diabaikan saja, korelasinya ke NFP payah.</p></div></div>
+</div>
+<div class="concl neutral"><div class="ct">Kesimpulan bagian ini</div><div class="cb"><p><strong>Datanya sekarang:</strong> pengangguran 4,0%. Kombinasi ini condong <strong>kuat</strong>, dan di rezim sekarang itu berarti Fed tidak terdesak melunak, jadi <strong>menekan</strong> aset beresiko.</p><p><strong>Kalau mau tahu duluan:</strong> klaim awal keluar tiap Kamis dan itu data ketenagakerjaan tercepat yang ada. NFP baru Jumat pertama tiap bulan, pengangguran ikut di situ, dan JOLTS paling lambat. ADP diabaikan saja, korelasinya ke NFP payah.</p></div></div>
 <p style="color:var(--muted);font-size:.85rem;margin-top:.9rem">Urutan ketepatan waktu: <strong>Initial Claims</strong> (mingguan) → <strong>NFP</strong> (Jumat pertama) → <strong>Unemployment Rate</strong> → <strong>JOLTS</strong>. Abaikan ADP, korelasinya ke NFP payah.</p>
 <h2 id="s06"><span class="n">06</span>Likuiditas</h2>
 <p class="h2sub">Suku bunga itu <em>harga</em> uang. Likuiditas itu <em>jumlah</em>-nya. Untuk crypto, jumlah sering lebih menentukan daripada harga.</p>
 <div class="tiles">
+<div class="tile good">
+<span class="lbl">Neraca Fed</span>
+<div class="val">6,750 T</div>
+<div class="chg dn">▲ +0,007 T <span style="font-weight:400;color:var(--muted)">vs cetakan lalu</span></div>
+
+
+<div class="asof">minggu 2026-12-16<br><span style='opacity:.75'>MINGGUAN · rilis Kamis</span></div>
+<div class="means">Total aset Fed. Naik = QE (uang dicetak masuk sistem). Turun = QT (uang ditarik keluar).</div>
+</div>
 <div class="tile good">
 <span class="lbl">TGA (kas pemerintah AS)</span>
 <div class="val">0,850 T</div>
@@ -416,6 +424,15 @@ sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendi
 <div class="asof">per 2026-12-18 · 2 hari lalu<br><span style='opacity:.75'>harian · lag ~1 hari</span></div>
 <div class="means">Uang yang parkir semalaman di Fed. Turun = uang keluar dari parkiran menuju pasar.</div>
 </div>
+<div class="tile good">
+<span class="lbl">NET LIQUIDITY (hitungan)</span>
+<div class="val">$5.900 T</div>
+<div class="chg dn">▲ +0,043 T <span style="font-weight:400;color:var(--muted)">vs cetakan lalu</span></div>
+
+
+<div class="asof">minggu 2026-12-16<br><span style='opacity:.75'>seturut seri paling lambat</span></div>
+<div class="means">Neraca Fed dikurangi TGA dikurangi RRP. Proksi kasar berapa uang yang benar-benar beredar di pasar. Korelasinya dengan Bitcoin secara historis mencolok.</div>
+</div>
 <div class="tile neutral">
 <span class="lbl">Pasokan stablecoin (USDT+USDC)</span>
 <div class="val">$239.4 M</div>
@@ -427,18 +444,18 @@ sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendi
 </div>
 </div>
 <div class="note"><strong>Catatan penting soal RRP.</strong> Saldonya tinggal $0.47 miliar per 2026-12-18, yang praktis nol. Artinya kanal "uang keluar dari parkiran menuju pasar" yang jadi bahan bakar besar di 2023-2024 <strong>sudah habis</strong>. Ke depan, tambahan likuiditas harus datang dari neraca Fed atau dari TGA yang dikuras, bukan lagi dari sini. Ini hal kecil yang gampang terlewat tapi mengubah dari mana bahan bakar berikutnya bisa muncul.</div>
-<div class="concl neutral"><div class="ct">Kesimpulan bagian ini</div><div class="cb"><p><strong>Cara bacanya sederhana.</strong> Bayangkan sistem keuangan sebagai kolam. Neraca Fed itu keran yang mengisi. TGA (rekening kas pemerintah) dan RRP (parkiran semalam) itu dua ember yang menahan air keluar dari kolam. Net liquidity adalah air yang benar-benar tersisa di kolam untuk dibelanjakan ke aset.</p><p><strong>Dan ini bagian yang paling penting di bagian ini.</strong> Ember RRP tinggal $0,47 miliar, praktis kosong. Sepanjang 2023-2024, pengurasan ember inilah yang jadi bahan bakar besar buat aset beresiko: uang pindah dari parkiran Fed ke pasar. <strong>Sumber itu sudah habis.</strong> Ke depan, tambahan likuiditas harus datang dari Fed melonggarkan neraca atau dari TGA yang dikuras. Ini hal kecil yang jarang masuk berita tapi mengubah dari mana kenaikan berikutnya bisa dibiayai.</p><p><strong>Khusus crypto</strong>, ada kolam kedua: pasokan stablecoin $239 miliar. Ini uang yang sudah ada di dalam ekosistem dan tinggal dibelanjakan. USDT dominance 9,70% memberi tahu seberapa banyak dari uang itu yang masih duduk diam. Turun = uangnya sedang dipakai beli aset. Naik = orang kabur ke tempat aman tanpa keluar dari crypto.</p></div></div>
+<div class="concl good"><div class="ct">Kesimpulan bagian ini</div><div class="cb"><p><strong>Cara bacanya sederhana.</strong> Bayangkan sistem keuangan sebagai kolam. Neraca Fed itu keran yang mengisi. TGA (rekening kas pemerintah) dan RRP (parkiran semalam) itu dua ember yang menahan air keluar dari kolam. Net liquidity adalah air yang benar-benar tersisa di kolam untuk dibelanjakan ke aset.</p><p><strong>Sekarang kolamnya berisi $5,900 triliun</strong>, dan naik $43 miliar dari cetakan mingguan sebelumnya. Arah naik berarti bahan bakar sedang bertambah.</p><p><strong>Dan ini bagian yang paling penting di bagian ini.</strong> Ember RRP tinggal $0,47 miliar, praktis kosong. Sepanjang 2023-2024, pengurasan ember inilah yang jadi bahan bakar besar buat aset beresiko: uang pindah dari parkiran Fed ke pasar. <strong>Sumber itu sudah habis.</strong> Ke depan, tambahan likuiditas harus datang dari Fed melonggarkan neraca atau dari TGA yang dikuras. Ini hal kecil yang jarang masuk berita tapi mengubah dari mana kenaikan berikutnya bisa dibiayai.</p><p><strong>Khusus crypto</strong>, ada kolam kedua: pasokan stablecoin $239 miliar. Ini uang yang sudah ada di dalam ekosistem dan tinggal dibelanjakan. USDT dominance 9,84% memberi tahu seberapa banyak dari uang itu yang masih duduk diam. Turun = uangnya sedang dipakai beli aset. Naik = orang kabur ke tempat aman tanpa keluar dari crypto.</p></div></div>
 <h2 id="s07"><span class="n">07</span>Selera risiko &amp; posisi pasar</h2>
 <p class="h2sub">Makro menjelaskan koreknya. Bagian ini menjelaskan bahan bakarnya. Ledakan besar terjadi waktu keduanya bertemu.</p>
 <div class="tiles">
-<div class="tile bad">
-<span class="lbl">Spread kredit high-yield</span>
-<div class="val">3.71%</div>
-<div class="chg dn">▼ -0,18% <span style="font-weight:400;color:var(--muted)">vs cetakan lalu</span></div>
+<div class="tile good">
+<span class="lbl">VIX</span>
+<div class="val">20.38</div>
+<div class="chg dn">▼ -3,39 <span style="font-weight:400;color:var(--muted)">vs cetakan lalu</span></div>
 
 
 <div class="asof">per 2026-12-17 · 3 hari lalu<br><span style='opacity:.75'>harian</span></div>
-<div class="means">Berapa ekstra bunga yang diminta untuk meminjamkan ke perusahaan berisiko. Melebar = pasar kredit takut. Ini pengukur selera risiko paling jujur yang ada.</div>
+<div class="means">Volatilitas saham yang diharapkan 30 hari ke depan.</div>
 </div>
 </div>
 <h3 style="font-size:.95rem;margin:1.6rem 0 .3rem">Posisi pasar crypto</h3>
@@ -532,8 +549,8 @@ sisanya riset manual bertanggal · setiap angka membawa tanggal cetakannya sendi
 <li><strong>Angka yang gagal ditarik ditampilkan sebagai gagal</strong>, tidak pernah dihilangkan diam-diam, dan tidak pernah diisi dari ingatan.</li>
 </ul>
 </div></details>
-<div class="note"><strong>Seri yang gagal ditarik pada run ini:</strong><br><code>DFEDTARU</code> · HTTPError: HTTP Error 403: Forbidden<br><code>DGS3MO</code> · HTTPError: HTTP Error 403: Forbidden<br><code>DGS5</code> · HTTPError: HTTP Error 403: Forbidden<br><code>DGS10</code> · HTTPError: HTTP Error 403: Forbidden<br><code>DGS30</code> · HTTPError: HTTP Error 403: Forbidden<br><code>DFII10</code> · HTTPError: HTTP Error 403: Forbidden<br><code>DFII5</code> · HTTPError: HTTP Error 403: Forbidden<br><code>T5YIE</code> · HTTPError: HTTP Error 403: Forbidden<br><code>T5YIFR</code> · HTTPError: HTTP Error 403: Forbidden<br><code>THREEFYTP10</code> · HTTPError: HTTP Error 403: Forbidden<br><code>CPIAUCSL</code> · HTTPError: HTTP Error 403: Forbidden<br><code>CPILFESL</code> · HTTPError: HTTP Error 403: Forbidden<br><code>CPIUFDSL</code> · HTTPError: HTTP Error 403: Forbidden<br><code>CUSR0000SASLE</code> · HTTPError: HTTP Error 403: Forbidden<br><code>UNRATE</code> · HTTPError: HTTP Error 403: Forbidden<br><code>PAYEMS</code> · HTTPError: HTTP Error 403: Forbidden<br><code>SAHMREALTIME</code> · HTTPError: HTTP Error 403: Forbidden<br><code>A191RL1Q225SBEA</code> · HTTPError: HTTP Error 403: Forbidden<br><code>DCOILWTICO</code> · HTTPError: HTTP Error 403: Forbidden<br><code>VIXCLS</code> · HTTPError: HTTP Error 403: Forbidden<br><code>WALCL</code> · HTTPError: HTTP Error 403: Forbidden<br><code>SP500</code> · HTTPError: HTTP Error 403: Forbidden<br><code>NASDAQCOM</code> · HTTPError: HTTP Error 403: Forbidden<br><br>Gagal di sini berarti tidak terjangkau dari mesin ini saat ini, bukan berarti serinya mati.</div>
-<div class="foot">Dibuat oleh <code>scripts/build_macro_dashboard.py</code> · 2026-12-20 04:09 WIB · sumber otomatis FRED + CoinGecko, sumber manual bertanggal di <code>scripts/macro_manual.json</code> · snapshot mentah tersimpan di <code>raw/macro-data-pulls/snapshots/</code>.<br>Penjelasan konsep lengkap ada di halaman wiki <code>concepts/macro-drivers-of-risk-assets.md</code>.</div>
+<div class="note"><strong>Seri yang gagal ditarik pada run ini:</strong><br><code>EFFR</code> · HTTPError: HTTP Error 403: Forbidden<br><code>DGS2</code> · HTTPError: HTTP Error 403: Forbidden<br><code>DGS5</code> · HTTPError: HTTP Error 403: Forbidden<br><code>T5YIFR</code> · HTTPError: HTTP Error 403: Forbidden<br><code>THREEFYTP10</code> · HTTPError: HTTP Error 403: Forbidden<br><code>PCEPI</code> · HTTPError: HTTP Error 403: Forbidden<br><code>PCEPILFE</code> · HTTPError: HTTP Error 403: Forbidden<br><code>CPIENGSL</code> · HTTPError: HTTP Error 403: Forbidden<br><code>CPIUFDSL</code> · HTTPError: HTTP Error 403: Forbidden<br><code>CUSR0000SAH1</code> · HTTPError: HTTP Error 403: Forbidden<br><code>CUSR0000SACL1E</code> · HTTPError: HTTP Error 403: Forbidden<br><code>PAYEMS</code> · HTTPError: HTTP Error 403: Forbidden<br><code>ICSA</code> · HTTPError: HTTP Error 403: Forbidden<br><code>SAHMREALTIME</code> · HTTPError: HTTP Error 403: Forbidden<br><code>DCOILBRENTEU</code> · HTTPError: HTTP Error 403: Forbidden<br><code>DCOILWTICO</code> · HTTPError: HTTP Error 403: Forbidden<br><code>DTWEXBGS</code> · HTTPError: HTTP Error 403: Forbidden<br><code>BAMLH0A0HYM2</code> · HTTPError: HTTP Error 403: Forbidden<br><code>SP500</code> · HTTPError: HTTP Error 403: Forbidden<br><code>NASDAQCOM</code> · HTTPError: HTTP Error 403: Forbidden<br><br>Gagal di sini berarti tidak terjangkau dari mesin ini saat ini, bukan berarti serinya mati.</div>
+<div class="foot">Dibuat oleh <code>scripts/build_macro_dashboard.py</code> · 2026-12-20 18:40 WIB · sumber otomatis FRED + CoinGecko, sumber manual bertanggal di <code>scripts/macro_manual.json</code> · snapshot mentah tersimpan di <code>raw/macro-data-pulls/snapshots/</code>.<br>Penjelasan konsep lengkap ada di halaman wiki <code>concepts/macro-drivers-of-risk-assets.md</code>.</div>
 </div>
 </body>
 </html>
