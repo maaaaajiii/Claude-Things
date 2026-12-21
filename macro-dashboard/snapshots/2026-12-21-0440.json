@@ -1,0 +1,128 @@
+{
+  "pulled_at": "2026-12-21 04:40",
+  "latest_prints": {
+    "EFFR": {
+      "date": "2026-12-17",
+      "value": 4.14
+    },
+    "DGS30": {
+      "date": "2026-12-17",
+      "value": 5.38
+    },
+    "DFII10": {
+      "date": "2026-12-17",
+      "value": 2.86
+    },
+    "T5YIFR": {
+      "date": "2026-12-18",
+      "value": 2.15
+    },
+    "THREEFYTP10": {
+      "date": "2026-12-11",
+      "value": 0.8474
+    },
+    "CPIAUCSL": {
+      "date": "2026-11-01",
+      "value": 3.73251
+    },
+    "CPILFESL": {
+      "date": "2026-11-01",
+      "value": 2.92681
+    },
+    "CPIUFDSL": {
+      "date": "2026-11-01",
+      "value": 3.3839
+    },
+    "CUSR0000SAH1": {
+      "date": "2026-11-01",
+      "value": 3.71003
+    },
+    "PAYEMS": {
+      "date": "2026-11-01",
+      "value": 159209.0
+    },
+    "ICSA": {
+      "date": "2026-12-12",
+      "value": 181000.0
+    },
+    "A191RL1Q225SBEA": {
+      "date": "2026-07-01",
+      "value": 4.3
+    },
+    "DCOILBRENTEU": {
+      "date": "2026-12-15",
+      "value": 83.33
+    },
+    "DCOILWTICO": {
+      "date": "2026-12-15",
+      "value": 77.73
+    },
+    "BAMLH0A0HYM2": {
+      "date": "2026-12-17",
+      "value": 3.71
+    },
+    "VIXCLS": {
+      "date": "2026-12-17",
+      "value": 20.38
+    },
+    "WALCL": {
+      "date": "2026-12-16",
+      "value": 6749679.0
+    },
+    "SP500": {
+      "date": "2026-12-17",
+      "value": 7196.6
+    }
+  },
+  "derived": {
+    "d30_20": -3.000000000000025,
+    "payems_chg": -6.0,
+    "payems_asof": "2026-11-01"
+  },
+  "regime": {
+    "driver": "unknown",
+    "driver_note": "Korelasi saham-obligasi gagal dihitung.",
+    "labor": "unknown",
+    "labor_note": "Sahm Rule tidak tersedia.",
+    "credit": "watch",
+    "credit_note": "Spread kredit mulai bergerak. Layak diawasi.",
+    "oas": 3.71
+  },
+  "coingecko": {
+    "total_mcap": 1700684107647.952,
+    "usdt_mcap": 170109817704,
+    "usdc_mcap": 69365935521,
+    "stable_total": 239475753225,
+    "usdt_dominance": 10.00243472253422,
+    "stable_dominance": 14.08114253247155,
+    "btc_dominance": 53.9485179422731,
+    "btc_price": 45507,
+    "btc_chg24h": -1.87603,
+    "eth_price": 1503.15,
+    "eth_chg24h": -2.73099,
+    "as_of": "2026-12-21"
+  },
+  "errors": {
+    "DFEDTARU": "HTTPError: HTTP Error 403: Forbidden",
+    "DGS3MO": "HTTPError: HTTP Error 403: Forbidden",
+    "DGS2": "HTTPError: HTTP Error 403: Forbidden",
+    "DGS5": "HTTPError: HTTP Error 403: Forbidden",
+    "DGS10": "HTTPError: HTTP Error 403: Forbidden",
+    "DFII5": "HTTPError: HTTP Error 403: Forbidden",
+    "T10YIE": "HTTPError: HTTP Error 403: Forbidden",
+    "T5YIE": "HTTPError: HTTP Error 403: Forbidden",
+    "PCEPI": "HTTPError: HTTP Error 403: Forbidden",
+    "PCEPILFE": "HTTPError: HTTP Error 403: Forbidden",
+    "CPIENGSL": "HTTPError: HTTP Error 403: Forbidden",
+    "CUSR0000SASLE": "HTTPError: HTTP Error 403: Forbidden",
+    "CUSR0000SACL1E": "HTTPError: HTTP Error 403: Forbidden",
+    "CPIMEDSL": "HTTPError: HTTP Error 403: Forbidden",
+    "UNRATE": "HTTPError: HTTP Error 403: Forbidden",
+    "CES0500000003": "HTTPError: HTTP Error 403: Forbidden",
+    "SAHMREALTIME": "HTTPError: HTTP Error 403: Forbidden",
+    "DTWEXBGS": "HTTPError: HTTP Error 403: Forbidden",
+    "WTREGEN": "HTTPError: HTTP Error 403: Forbidden",
+    "RRPONTSYD": "HTTPError: HTTP Error 403: Forbidden",
+    "NASDAQCOM": "HTTPError: HTTP Error 403: Forbidden"
+  }
+}
