@@ -1,0 +1,209 @@
+{
+  "pulled_at": "2026-12-24 05:23",
+  "latest_prints": {
+    "DFEDTARU": {
+      "date": "2026-12-23",
+      "value": 4.25
+    },
+    "EFFR": {
+      "date": "2026-12-22",
+      "value": 4.14
+    },
+    "DGS3MO": {
+      "date": "2026-12-22",
+      "value": 4.45
+    },
+    "DGS2": {
+      "date": "2026-12-22",
+      "value": 4.85
+    },
+    "DGS5": {
+      "date": "2026-12-22",
+      "value": 4.86
+    },
+    "DGS10": {
+      "date": "2026-12-22",
+      "value": 5.02
+    },
+    "DGS30": {
+      "date": "2026-12-22",
+      "value": 5.41
+    },
+    "DFII10": {
+      "date": "2026-12-22",
+      "value": 2.86
+    },
+    "DFII5": {
+      "date": "2026-12-22",
+      "value": 2.7
+    },
+    "T10YIE": {
+      "date": "2026-12-23",
+      "value": 2.17
+    },
+    "T5YIE": {
+      "date": "2026-12-23",
+      "value": 2.18
+    },
+    "T5YIFR": {
+      "date": "2026-12-23",
+      "value": 2.16
+    },
+    "THREEFYTP10": {
+      "date": "2026-12-18",
+      "value": 0.8779
+    },
+    "CPIAUCSL": {
+      "date": "2026-11-01",
+      "value": 3.73251
+    },
+    "CPILFESL": {
+      "date": "2026-11-01",
+      "value": 2.92681
+    },
+    "PCEPI": {
+      "date": "2026-11-01",
+      "value": 3.75024
+    },
+    "PCEPILFE": {
+      "date": "2026-11-01",
+      "value": 3.41308
+    },
+    "CPIENGSL": {
+      "date": "2026-11-01",
+      "value": 14.0672
+    },
+    "CPIUFDSL": {
+      "date": "2026-11-01",
+      "value": 3.3839
+    },
+    "CUSR0000SAH1": {
+      "date": "2026-11-01",
+      "value": 3.71003
+    },
+    "CUSR0000SASLE": {
+      "date": "2026-11-01",
+      "value": 3.63751
+    },
+    "CUSR0000SACL1E": {
+      "date": "2026-11-01",
+      "value": 0.69767
+    },
+    "CPIMEDSL": {
+      "date": "2026-11-01",
+      "value": 1.6183
+    },
+    "UNRATE": {
+      "date": "2026-11-01",
+      "value": 4.0
+    },
+    "PAYEMS": {
+      "date": "2026-11-01",
+      "value": 159209.0
+    },
+    "ICSA": {
+      "date": "2026-12-12",
+      "value": 181000.0
+    },
+    "CES0500000003": {
+      "date": "2026-11-01",
+      "value": 2.97297
+    },
+    "SAHMREALTIME": {
+      "date": "2026-11-01",
+      "value": -0.03
+    },
+    "A191RL1Q225SBEA": {
+      "date": "2026-07-01",
+      "value": 4.3
+    },
+    "DCOILBRENTEU": {
+      "date": "2026-12-22",
+      "value": 93.05
+    },
+    "DCOILWTICO": {
+      "date": "2026-12-22",
+      "value": 86.64
+    },
+    "DTWEXBGS": {
+      "date": "2026-12-18",
+      "value": 125.8799
+    },
+    "BAMLH0A0HYM2": {
+      "date": "2026-12-22",
+      "value": 3.58
+    },
+    "VIXCLS": {
+      "date": "2026-12-22",
+      "value": 17.35
+    },
+    "WALCL": {
+      "date": "2026-12-16",
+      "value": 6749679.0
+    },
+    "WTREGEN": {
+      "date": "2026-12-16",
+      "value": 849676.0
+    },
+    "RRPONTSYD": {
+      "date": "2026-12-23",
+      "value": 1.415
+    },
+    "SP500": {
+      "date": "2026-12-23",
+      "value": 7378.44
+    },
+    "NASDAQCOM": {
+      "date": "2026-12-23",
+      "value": 25028.96
+    }
+  },
+  "derived": {
+    "2s10s": 16.999999999999993,
+    "2s10s_asof": "2026-12-22",
+    "5s30s": 54.999999999999986,
+    "5s30s_asof": "2026-12-22",
+    "3m10y": 56.99999999999994,
+    "3m10y_asof": "2026-12-22",
+    "d2_20": 21.999999999999975,
+    "d10_20": 9.999999999999964,
+    "d30_20": 12.00000000000001,
+    "2s10s_chg20": -12.00000000000001,
+    "level_chg20": 15.99999999999997,
+    "net_liquidity": 5.898588000000001,
+    "net_liquidity_asof": "2026-12-16",
+    "net_liquidity_chg": 0.023262000000000782,
+    "stock_bond_corr": 0.5263859117455961,
+    "sahm": -0.03,
+    "sahm_gap": 0.53,
+    "payems_chg": -6.0,
+    "payems_asof": "2026-11-01",
+    "real_policy_rate": 0.8369200000000001,
+    "core_gap": 0.48626999999999976
+  },
+  "regime": {
+    "driver": "growth",
+    "driver_note": "Saham dan yield bergerak SEARAH. Pasar sedang dikendarai cerita pertumbuhan: yield naik dibaca sebagai ekonomi kuat, dan saham ikut naik.",
+    "corr": 0.5263859117455961,
+    "labor": "inflation",
+    "labor_note": "Sahm Rule di -0.03, masih jauh di bawah ambang resesi 0,50. Artinya kita di rezim GOOD NEWS IS BAD NEWS: data tenaga kerja yang kuat berarti Fed tidak perlu melunak, dan itu jelek untuk aset beresiko. Data tenaga kerja yang lemah justru dibaca positif.",
+    "credit": "watch",
+    "credit_note": "Spread kredit mulai bergerak. Layak diawasi.",
+    "oas": 3.58
+  },
+  "coingecko": {
+    "total_mcap": 1764778815881.5574,
+    "usdt_mcap": 169768972608,
+    "usdc_mcap": 68651961674,
+    "stable_total": 238420934282,
+    "usdt_dominance": 9.61984420258329,
+    "stable_dominance": 13.509961256130671,
+    "btc_dominance": 53.766930638096056,
+    "btc_price": 47232,
+    "btc_chg24h": 0.35586,
+    "eth_price": 1533.46,
+    "eth_chg24h": 0.95772,
+    "as_of": "2026-12-24"
+  },
+  "errors": {}
+}
